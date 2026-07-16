@@ -255,5 +255,17 @@ const resourceData = [
                 ]
             }
         ]
+    },
+    {
+        category: "初級日文N5研習班-延伸學習班",
+        categoryId: "jp-n5-tutorial-4",
+        topics: [
+            {
+                title: "Ch.35 ",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1a-IF2mp9IC3v-2lLjDO8F6PJcLMaBp_q/view?usp=sharing" }
+                ]
+            }
+        ]
     }
 ];
