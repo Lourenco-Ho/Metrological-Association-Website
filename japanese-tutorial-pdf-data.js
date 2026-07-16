@@ -261,9 +261,10 @@ const resourceData = [
         categoryId: "jp-n5-tutorial-4",
         topics: [
             {
-                title: "Ch.35 ",
+                title: "Ch.36 んです",
                 files: [
-                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1a-IF2mp9IC3v-2lLjDO8F6PJcLMaBp_q/view?usp=sharing" }
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1a-IF2mp9IC3v-2lLjDO8F6PJcLMaBp_q/view?usp=sharing" },
+                    { desc: "參考網站", url: "https://www.tomojuku.com/blog/ndesu3/" }
                 ]
             }
         ]
