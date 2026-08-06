@@ -266,6 +266,12 @@ const resourceData = [
                     { desc: "課堂筆記", url: "https://drive.google.com/file/d/1a-IF2mp9IC3v-2lLjDO8F6PJcLMaBp_q/view?usp=sharing" },
                     { desc: "參考網站", url: "https://www.tomojuku.com/blog/ndesu3/" }
                 ]
+            },
+            {
+                title: "Ch.37 て形補助動詞(1)-行動狀態",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1pNwLkK7Hk8ojq2X6NVQrZfIl6kba75o0/view?usp=drivesdk" }
+                ]
             }
         ]
     }
