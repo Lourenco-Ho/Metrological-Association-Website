@@ -1,4 +1,4 @@
-const resourceData = [
+const resourceData = [ 
     {
         category: "初級日文N5研習班-初班",
         categoryId: "jp-n5-tutorial-1",
