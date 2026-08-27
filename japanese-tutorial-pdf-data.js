@@ -272,6 +272,18 @@ const resourceData = [
                 files: [
                     { desc: "課堂筆記", url: "https://drive.google.com/file/d/1pNwLkK7Hk8ojq2X6NVQrZfIl6kba75o0/view?usp=drivesdk" }
                 ]
+            },
+            {
+                title: "Ch.38 て形補助動詞(2)-趨勢描述",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/19UF0LCjAjriZofiy1ERTw4P_M3CHkgtF/view?usp=sharing" }
+                ]
+            },
+            {
+                title: "Ch.39 て形補助動詞(3)-願望(2)...",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1Qih502B9sEISA-BCbU-S4-uiAlb3NUFr/view?usp=sharing" }
+                ]
             }
         ]
     }
