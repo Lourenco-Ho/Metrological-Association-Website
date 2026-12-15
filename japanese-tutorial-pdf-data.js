@@ -32,12 +32,14 @@ const resourceData = [
                 title: "Ch.3 助詞 も",
                 files: [
                     { desc: "課堂筆記", url: "https://drive.google.com/file/d/1HwTGfq2JizsGhU_dvc2LqnANnhqzUQTC/view?usp=drive_link" },
+                    { desc: "延伸練習(FX.3A)", url: "https://drive.google.com/file/d/1rUmFhb2doMEzpl3qpJ5TWr4dPQWbWDuH/view?usp=sharing" }
                 ]
             },
             {
                 title: "Ch.4 指示代名詞",
                 files: [
                     { desc: "課堂筆記", url: "https://drive.google.com/file/d/1R5bUkd0jWjGLXoTpsZob-RRFM9nnVoME/view?usp=sharing" },
+                    { desc: "延伸練習(FX.4A)", url: "https://drive.google.com/file/d/1JvGxmX7GJ47QJjOUHuS0-OiLJSkcmGzO/view?usp=sharing" }
                 ]
             }
             ,
