@@ -282,9 +282,27 @@ const resourceData = [
                 ]
             },
             {
-                title: "Ch.39 て形補助動詞(3)-願望(2)...",
+                title: "Ch.39 て形補助動詞(3)-願望(2)",
                 files: [
                     { desc: "課堂筆記", url: "https://drive.google.com/file/d/1Qih502B9sEISA-BCbU-S4-uiAlb3NUFr/view?usp=sharing" }
+                ]
+            },
+            {
+                title: "Ch.40 自他動詞",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1PYE2A3Mrtn45rkmbRNu2mxQZUb5cenzn/view?usp=sharing" }
+                ]
+            },
+            {
+                title: "Ch.41 て形補助動詞(4)-物件狀態",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1u0r5t0B55xwcrNYNKPpDUuJJT_9YBYq1/view?usp=sharing" }
+                ]
+            },
+            {
+                title: "Ch.42 授受動詞",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1lj-O4J-FoWeJD_JCHZGNtR-z_PHhWepj/view?usp=sharing" }
                 ]
             }
         ]
