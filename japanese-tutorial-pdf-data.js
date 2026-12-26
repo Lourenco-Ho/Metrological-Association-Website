@@ -137,7 +137,8 @@ const resourceData = [
             {
                 title: "Ch.22A 動詞(5A)-て形",
                 files: [
-                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1tAIWXAoo8Bg45woCGM-wBCplz4n3Fbt5/view?usp=sharing" }
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1tAIWXAoo8Bg45woCGM-wBCplz4n3Fbt5/view?usp=sharing" },
+                    { desc: "延伸練習(FX.A22A)", url: "https://drive.google.com/file/d/1aKKqNpLL2n03J7TSMU8zAX78GEWy_jpO/view?usp=sharing" }
                 ]
             },
             {
