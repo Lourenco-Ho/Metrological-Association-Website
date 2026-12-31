@@ -305,6 +305,12 @@ const resourceData = [
                 files: [
                     { desc: "課堂筆記", url: "https://drive.google.com/file/d/1lj-O4J-FoWeJD_JCHZGNtR-z_PHhWepj/view?usp=sharing" }
                 ]
+            },
+            {
+                title: "Ch.43 て形補助動詞(5)-授受動詞",
+                files: [
+                    { desc: "課堂筆記", url: "https://drive.google.com/file/d/1G5eT5Ip2pZ_wMMp4jxrbdiDuLsGebYBc/view?usp=sharing" }
+                ]
             }
         ]
     }
